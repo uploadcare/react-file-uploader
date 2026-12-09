@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.19.1](https://github.com/uploadcare/react-components/compare/@uploadcare/react-uploader@1.19.0...@uploadcare/react-uploader@1.19.1) (2026-12-09)
+
+### Bug Fixes
+
+- **deps:** bump @uploadcare/file-uploader from 1.37.0 to 1.37.1 ([#152](https://github.com/uploadcare/react-components/issues/152)) ([0ce0fb5](https://github.com/uploadcare/react-components/commit/0ce0fb579245f8725b6789cc1bbd00d86343dee3))
+
 # [1.19.0](https://github.com/uploadcare/react-components/compare/@uploadcare/react-uploader@1.18.0...@uploadcare/react-uploader@1.19.0) (2026-11-25)
 
 ### Bug Fixes
