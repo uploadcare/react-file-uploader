@@ -47,5 +47,7 @@ jobs:
         run: npm test
       - name: Build
         run: npm run build
+      - name: Load the built package in Node (ESM, CJS, types)
+        run: npm run test:dist --workspace @uploadcare/react-uploader
       - name: Run e2e apps (React 18 and 19)
         run: npm run test:e2e

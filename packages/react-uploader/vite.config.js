@@ -29,7 +29,7 @@ export default defineConfig(({ command }) => {
         external: [
           "react",
           "next",
-          "next/dynamic",
+          "next/dynamic.js",
           "@uploadcare/file-uploader",
         ],
         output: {
