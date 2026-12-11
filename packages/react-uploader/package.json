@@ -46,6 +46,7 @@
     "build": "tsc && vite build && cp dist/react-uploader.d.ts dist/react-uploader.d.cts && cp dist/nextjs.d.ts dist/nextjs.d.cts",
     "preview": "vite preview",
     "test": "vitest run",
+    "test:dist": "node --test tests/dist.node.mjs",
     "test:watch": "vitest"
   },
   "peerDependencies": {
