@@ -10,21 +10,40 @@
   "main": "./dist/react-uploader.cjs",
   "module": "./dist/react-uploader.js",
   "types": "./dist/react-uploader.d.ts",
+  "typesVersions": {
+    "*": {
+      "next": [
+        "./dist/nextjs.d.ts"
+      ]
+    }
+  },
   "exports": {
     ".": {
-      "import": "./dist/react-uploader.js",
-      "require": "./dist/react-uploader.cjs"
+      "import": {
+        "types": "./dist/react-uploader.d.ts",
+        "default": "./dist/react-uploader.js"
+      },
+      "require": {
+        "types": "./dist/react-uploader.d.cts",
+        "default": "./dist/react-uploader.cjs"
+      }
     },
     "./next": {
-      "import": "./dist/nextjs.js",
-      "require": "./dist/nextjs.cjs"
+      "import": {
+        "types": "./dist/nextjs.d.ts",
+        "default": "./dist/nextjs.js"
+      },
+      "require": {
+        "types": "./dist/nextjs.d.cts",
+        "default": "./dist/nextjs.cjs"
+      }
     },
     "./core.css": "./dist/react-uploader.css"
   },
   "scripts": {
     "start": "vite",
     "dev": "tsc && vite build --watch",
-    "build": "tsc && vite build",
+    "build": "tsc && vite build && cp dist/react-uploader.d.ts dist/react-uploader.d.cts && cp dist/nextjs.d.ts dist/nextjs.d.cts",
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest"
