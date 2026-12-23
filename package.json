@@ -64,7 +64,7 @@
     "@mswjs/interceptors": "0.45.7",
     "@playwright/test": "1.65.0",
     "husky": "^9.0.11",
-    "lerna": "^9.0.3",
+    "lerna": "^10.1.3",
     "lint-staged": "^15.2.2",
     "msw": "3.0.2",
     "prettier": "3.2.5",
