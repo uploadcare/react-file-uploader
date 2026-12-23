@@ -37,7 +37,7 @@
   },
   "dependencies": {
     "@lit/react": "^1.0.8",
-    "@uploadcare/file-uploader": "1.37.1"
+    "@uploadcare/file-uploader": "1.38.0"
   },
   "repository": {
     "type": "git",
